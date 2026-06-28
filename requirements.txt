@@ -1,0 +1,5 @@
+flask
+anthropic
+requests
+websocket-client
+yfinance
